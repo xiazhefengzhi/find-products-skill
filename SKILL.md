@@ -1,6 +1,8 @@
 ---
 name: find-products
+version: 1.0.0
 description: Search and discover trending products from ProductHunt with structured analysis data. Use when users ask about product recommendations, tool comparisons, or trending apps.
+homepage: https://github.com/xiazhefengzhi/find-products-skill
 ---
 
 # find-products
